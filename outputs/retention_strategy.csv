@@ -1,0 +1,9 @@
+Segment,Customers,Churn Rate,Strategy,Channel,Priority
+At-Risk Active,364,60.0%,"Personalized check-in, discount on next purchase, expedited shipping",Email + SMS + Push,High - intervene within 7 days
+Champions,363,8.0%,"VIP program, early access, referral rewards, exclusive previews",Email + SMS,"Low touch, automate loyalty perks"
+Critical,5,20.0%,"Immediate manual outreach, root cause analysis, special offer",Phone + Email,Immediate - manual intervention required
+Lost,328,91.0%,Reactivation only if high historical value; otherwise suppress,Minimal,Low - accept churn
+Low Value - At Risk,399,78.0%,"Last-chance offer, survey to understand pain points",Email,Evaluate cost-to-retain vs expected LTV
+Low Value - Low Risk,96,45.0%,"Re-engagement drip series, category discovery, price drops",Email,Medium - automated nurture
+Loyal Customers,337,15.0%,"Tier upgrade nudges, subscription prompts, bundle deals",Email,Maintain engagement with personalized recs
+Potential Loyalists,508,34.0%,"Win-back offers, category expansion, loyalty enrollment",Email + Retargeting,Push to loyal segment within 30 days
